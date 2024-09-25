@@ -6,11 +6,8 @@
 
 ### **índice**
 
-[[Requisitos Técnicos - Proyecto integrador](https://www.notion.so/Requisitos-T-cnicos-Proyecto-integrador-178374fbc46a45c3bbabf7c22f8a5e46?pvs=21)](https://www.notion.so/Requisitos-T-cnicos-Proyecto-integrador-178374fbc46a45c3bbabf7c22f8a5e46?pvs=21)
-
-[[Cursos Online ](https://www.notion.so/Cursos-Online-b9def871e823426a99154b3f727bbd42?pvs=21)](https://www.notion.so/Cursos-Online-b9def871e823426a99154b3f727bbd42?pvs=21)
-
-[[Guias Faciles](https://www.notion.so/Guias-Faciles-b14d085948574dd1b65d6aab8249e0eb?pvs=21)](https://www.notion.so/Guias-Faciles-b14d085948574dd1b65d6aab8249e0eb?pvs=21)
+**DOCUMENTACION**
+https://persistent-hosta-c40.notion.site/Proyecto-integrador-642c0df43f204e64b75a568872fcde26
 
 ### **Reglas de equipo:**
 
