@@ -15,15 +15,6 @@ Conectamos a los usuarios con los mejores restaurantes de su ciudad.
 Utilizando algoritmos de recomendación personalizados y un sistema de reseñas verificadas, Foddies asegura una experiencia gastronómica auténtica y confiable. 
 La aplicación cuenta con funcionalidades como búsqueda avanzada, filtros personalizados, algoritmos de valoraciones y una comunidad activa de usuarios.
 
----
-
-**Tec Lead** @holguer pinzon 
-**Proyect Manager** @lui Tamayo  
-**DEVS** @olmar canchano @Josefina Valoyes Córdoba 
-
-**DOCUMENTACION**
-https://persistent-hosta-c40.notion.site/Proyecto-integrador-642c0df43f204e64b75a568872fcde26
-
 
 
 ---
