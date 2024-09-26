@@ -1,13 +1,14 @@
 
 <img src="https://github.com/user-attachments/assets/bea50610-9ad4-4daf-bb5f-83778e821327" alt="Logo Foddies" width="400" />
 
- **¡Foddies es tu app foodie favorita!**
+### ¡Foddies es tu app foodie favorita! 
+
 Encuentra restaurantes increíbles, lee reseñas honestas y comparte tus experiencias con otros amantes de la comida.  
 ¡Es como tener un amigo que siempre sabe dónde comer rico!
 
 * Captura tus momentos culinarios favoritos y descubre tu próximo restaurante favorito.
 
-### ¡Es fácil, divertido y delicioso! 
+**¡Es fácil, divertido y delicioso!**
 
 ---
 Conectamos a los usuarios con los mejores restaurantes de su ciudad. 
